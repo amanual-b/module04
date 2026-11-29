@@ -42,7 +42,8 @@ public class RestaurantController : ControllerBase
         return Ok(restaurants);
     }
 
-    [Authorize(Roles = "Admin, Customer")]
+    [Authorize(Policy ="VerifiedCustomer")]
+    //[Authorize(Roles = "Admin, Customer")]
     [HttpGet("Active")]
     public IActionResult GetAllActiveRestaurant()
     {
