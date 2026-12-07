@@ -1,0 +1,9 @@
+namespace AddisEatsRestaurants.Api.Models.Notifications;
+
+public record EmailMessage
+(
+    string To,
+    string Subject,
+    string HtmlBody,
+    string TextBody
+);
