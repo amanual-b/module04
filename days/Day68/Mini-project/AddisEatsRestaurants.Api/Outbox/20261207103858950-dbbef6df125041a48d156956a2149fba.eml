@@ -1,0 +1,22 @@
+To: almaz@example.com
+Subject:Your Addis Eats order is confirmed
+MIME-Version: 1.0
+Content-Type: multipart/alternative: boundary="EMAIL_BOUNDARY"
+
+--EMAIL_BOUNDARY
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+T1JERVIgQ09ORklSTUVEIQ0KDQpEZWFyIEFsbWF6IEJla2VsZSwNCg0KWW91ciBBZGRpcyBFYXRz
+IE9yZGVyIGhhcyBiZWVuIGNvbmZpcm1lZC4NCg0KT3JkZXIgUmVmZXJlbmNlOiBBRS0yMDI2LTAw
+OTENCg0KVG90YWw6IDUzOC41MCBFVEINCg0KT3JkZXIgVGltZTogMTM6MzcsIDcgRGVjIDIwMjYN
+Cg0KVGhhbmtZb3UgZm9yIGNob29zaW5nIEFkZGlzIEVhdHMh
+--EMAIL_BOUNDARY
+ContentType: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+T1JERVIgQ09ORklSTUVEIQ0KDQpEZWFyIEFsbWF6IEJla2VsZSwNCg0KWW91ciBBZGRpcyBFYXRz
+IE9yZGVyIGhhcyBiZWVuIGNvbmZpcm1lZC4NCg0KT3JkZXIgUmVmZXJlbmNlOiBBRS0yMDI2LTAw
+OTENCg0KVG90YWw6IDUzOC41MCBFVEINCg0KT3JkZXIgVGltZTogMTM6MzcsIDcgRGVjIDIwMjYN
+Cg0KVGhhbmtZb3UgZm9yIGNob29zaW5nIEFkZGlzIEVhdHMh
+--EMAIL_BOUNDARY--
